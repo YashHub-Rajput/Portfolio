@@ -1,6 +1,7 @@
 import ScrollyCanvas from "@/components/ScrollyCanvas";
 import About from "@/components/About";
 import Projects from "@/components/Projects";
+import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
 
 export default function Home() {
@@ -21,6 +22,9 @@ export default function Home() {
         Projects appears after the About section.
       */}
       <Projects />
+      
+      {/* Contact Form */}
+      <Contact />
       
       {/* Footer */}
       <Footer />

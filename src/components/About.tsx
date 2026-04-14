@@ -50,7 +50,7 @@ export default function About() {
   ];
 
   return (
-    <section className="bg-[#121212] py-32 px-6 md:px-12 lg:px-24 w-full text-white relative z-20 border-t border-white/5">
+    <section id="about" className="bg-[#121212] py-32 px-6 md:px-12 lg:px-24 w-full text-white relative z-20 border-t border-white/5">
       <div className="max-w-7xl mx-auto flex flex-col gap-24">
         
         {/* Objective & Quick Intro */}

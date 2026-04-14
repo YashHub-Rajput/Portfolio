@@ -7,6 +7,8 @@ const inter = Inter({
   subsets: ["latin"],
 });
 
+import Navbar from "@/components/Navbar";
+
 export const metadata: Metadata = {
   title: "Yash Rajput | Creative Developer",
   description: "Scrollytelling experimental portfolio",
@@ -18,8 +20,9 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${inter.variable} min-h-screen antialiased`}>
-      <body className="min-h-screen flex flex-col bg-background text-foreground">
+    <html lang="en" className={`${inter.variable} min-h-screen antialiased scroll-smooth`}>
+      <body className="min-h-screen flex flex-col bg-background text-foreground relative">
+        <Navbar />
         {children}
       </body>
     </html>

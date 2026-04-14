@@ -5,19 +5,19 @@ export default function Projects() {
       role: "AI & Full Stack Developer",
       desc: "An AI-powered platform for real-time detection of suspicious messages, emails, and URLs, providing risk scores and clear insights with a 3-layer system combining rule-based detection, live URL threat scanning, and LLM-based analysis.",
       tags: ["Next.js", "TypeScript", "Tailwind CSS", "Groq/LLaMA 70B", "VirusTotal API", "Supabase"],
-      link: "#"
+      link: "https://scamshield-beta.vercel.app/"
     },
     {
       title: "COUNCIL CONNECT",
       role: "Full Stack Developer",
       desc: "A one-step platform for students to engage with college events, elections, and the student council – designed to encourage leadership, transparency, and student empowerment.",
       tags: ["React.js", "Tailwind CSS", "Node.js", "Express.js", "MongoDB", "TanStack Query"],
-      link: "#"
+      link: "https://scies.vercel.app"
     }
   ];
 
   return (
-    <section className="bg-[#0a0a0a] py-32 px-6 md:px-12 lg:px-24 w-full text-white relative z-20">
+    <section id="projects" className="bg-[#0a0a0a] py-32 px-6 md:px-12 lg:px-24 w-full text-white relative z-20">
       <div className="max-w-7xl mx-auto">
         <div className="mb-16">
           <h3 className="text-4xl md:text-6xl font-bold tracking-tight mb-4 text-white">Featured Projects</h3>
